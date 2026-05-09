@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Web Developer - Services</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+        }
+
+        /* Page Title Section */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+        }
+
+        .hero-section p {
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+
+        /* Section Title */
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.2rem;
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        /* Service Card */
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: 0.4s;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon {
+            width: 90px;
+            height: 90px;
+            background: #0d6efd;
+            color: white;
+            margin: auto;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 35px;
+            margin-bottom: 25px;
+        }
+
+        .service-card h4 {
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        /* Client Section */
+        .client-section {
+            background: #ffffff;
+        }
+
+        .client-box {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .client-box:hover {
+            background: #0d6efd;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #212529;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="container navbar">
+
+            <h2 class="logo">MyPortfolio</h2>
+
+            <nav>
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="protfolipage.html">Portfolio</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+    <!-- Page Title Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1>Professional Web Developer</h1>
+            <p>
+                Building Modern, Responsive & User-Friendly Websites for Your Business
+            </p>
+        </div>
+    </section>
+
+    <!-- All Service Grid Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+
+            <div class="row g-4">
+
+                <!-- Service 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+
+                        <h4>Website Development</h4>
+
+                        <p>
+                            Professional responsive website development using HTML, CSS,
+                            Bootstrap, JavaScript, and modern frameworks.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+
+                        <h4>Frontend Design</h4>
+
+                        <p>
+                            Clean and attractive UI/UX design to improve user experience and
+                            increase engagement.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+
+                        <h4>Responsive Design</h4>
+
+                        <p>
+                            Mobile-friendly layouts that work perfectly on desktop, tablet,
+                            and mobile devices.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+
+                        <h4>E-Commerce Website</h4>
+
+                        <p>
+                            Complete online store setup with product pages, shopping cart,
+                            and payment integration.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-search"></i>
+                        </div>
+
+                        <h4>SEO Optimization</h4>
+
+                        <p>
+                            SEO-friendly coding structure to improve website ranking on
+                            search engines.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+
+                        <h4>Website Support</h4>
+
+                        <p>
+                            Website maintenance, bug fixing, performance optimization,
+                            and hosting support.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Section -->
+    <section class="client-section py-5">
+        <div class="container">
+            <h2 class="section-title">Trusted Clients</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="client-box">
+                        TechSoft Ltd
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="client-box">
+                        Creative Agency
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="client-box">
+                        Digital World
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="client-box">
+                        NextGen IT
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Professional Web Developer | All Rights Reserved
+        </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript -->
+    <script>
+        // Simple Welcome Message
+        window.onload = function () {
+            console.log("Professional Service Page Loaded Successfully!");
+        };
+    </script>
+
+</body>
+
+</html>
